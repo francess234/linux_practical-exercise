@@ -1,0 +1,1 @@
+# Placeholder: populate during Task F; then demonstrate grep, sort, and wc -l.
