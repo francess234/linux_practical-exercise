@@ -83,9 +83,9 @@ Save screenshots in `screenshots/`:
 
 ## Reflection
 Answer the questions in `reflection/answers.md`:
-1. General purpose of `/etc` and `/var`.
-2. Difference between `mkdir` and `touch`.
-3. Difference between `ls -l` and `ls -a`.
+1. General purpose of `/etc` and `/var` : /etc holds system-wide configuration files while /var holds variable data tat changes while sysytem runs
+2. Difference between `mkdir` and `touch` : mkdir makes directories while touch makes empty files
+3. Difference between `ls -l` and `ls -a` : ls -l shows detailed file information icluding permissions while ls -a shows all files including hidden files
 4. Meaning of execute (`x`) permission on a directory.
 5. Difference between `grep` and `find`.
 6. What a pipe (`|`) does.
